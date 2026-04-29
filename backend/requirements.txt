@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+spacy
+pyttsx3
+pydantic
+python-multipart
