@@ -1,61 +1,179 @@
 <div align="center">
 
-<!-- Animated SVG Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Hey%20Luthando%20%F0%9F%A4%96&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Voice-Controlled%20Context-Aware%20Assistant&descAlignY=58&descSize=18&descColor=a78bfa" width="100%"/>
+<!--  ══════════════════════════════════════════════════════════
+      ANIMATED HEADER — Venom style with twinkling stars
+      ══════════════════════════════════════════════════════════ -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=venom&color=0:0d0221,30:1a0533,60:0d1b4b,100:000d1f&height=280&section=header&text=Hey%20Luthando%20%F0%9F%A4%96&fontSize=62&fontColor=FFFFFF&fontAlignY=42&animation=twinkling&stroke=7C3AED&strokeWidth=2&desc=✦%20AI%20Voice-Controlled%20%E2%80%A2%20Context-Aware%20%E2%80%A2%20Proactive%20✦&descAlignY=62&descSize=17&descColor=C4B5FD"/>
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d0221,30:1a0533,60:0d1b4b,100:000d1f&height=280&section=header&text=Hey%20Luthando%20%F0%9F%A4%96&fontSize=62&fontColor=FFFFFF&fontAlignY=42&animation=twinkling&stroke=7C3AED&strokeWidth=2&desc=✦%20AI%20Voice-Controlled%20%E2%80%A2%20Context-Aware%20%E2%80%A2%20Proactive%20✦&descAlignY=62&descSize=17&descColor=C4B5FD" width="100%" alt="Hey Luthando Banner"/>
+</picture>
 
-<!-- Typing animation -->
+<!-- ─── Animated Mic + Sound Wave SVG ─── -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 90" width="100%">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <!-- Glow blob -->
+  <ellipse cx="400" cy="45" rx="60" ry="40" fill="url(#glow)" filter="url(#blur)">
+    <animate attributeName="rx" values="60;80;60" dur="2.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="2.5s" repeatCount="indefinite"/>
+  </ellipse>
+  <!-- Microphone -->
+  <rect x="392" y="18" width="16" height="26" rx="8" fill="#7C3AED"/>
+  <path d="M382 38 Q382 54 400 54 Q418 54 418 38" fill="none" stroke="#A78BFA" stroke-width="2.5"/>
+  <line x1="400" y1="54" x2="400" y2="66" stroke="#A78BFA" stroke-width="2.5"/>
+  <line x1="390" y1="66" x2="410" y2="66" stroke="#A78BFA" stroke-width="2.5"/>
+  <!-- Pulse rings -->
+  <circle cx="400" cy="40" r="34" fill="none" stroke="#7C3AED" stroke-width="1.5" opacity="0">
+    <animate attributeName="r" values="34;70;34" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.9;0;0.9" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="400" cy="40" r="34" fill="none" stroke="#A78BFA" stroke-width="1" opacity="0">
+    <animate attributeName="r" values="34;70;34" dur="2s" begin="0.7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.6;0;0.6" dur="2s" begin="0.7s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Equalizer — LEFT -->
+  <rect x="290" y="50" width="8" height="18" rx="4" fill="#7C3AED" opacity="0.7">
+    <animate attributeName="height" values="18;32;10;26;18" dur="1.4s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="50;36;58;42;50" dur="1.4s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="305" y="42" width="8" height="28" rx="4" fill="#9333EA" opacity="0.8">
+    <animate attributeName="height" values="28;14;38;22;28" dur="1.1s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="42;56;30;46;42" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="320" y="46" width="8" height="22" rx="4" fill="#A78BFA" opacity="0.9">
+    <animate attributeName="height" values="22;36;12;28;22" dur="1.6s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="46;32;56;40;46" dur="1.6s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="335" y="38" width="8" height="32" rx="4" fill="#C4B5FD">
+    <animate attributeName="height" values="32;18;42;24;32" dur="1.3s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="38;52;26;44;38" dur="1.3s" repeatCount="indefinite"/>
+  </rect>
+  <!-- Equalizer — RIGHT -->
+  <rect x="457" y="38" width="8" height="32" rx="4" fill="#C4B5FD">
+    <animate attributeName="height" values="32;20;44;16;32" dur="1.5s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="38;50;24;52;38" dur="1.5s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="472" y="46" width="8" height="22" rx="4" fill="#A78BFA" opacity="0.9">
+    <animate attributeName="height" values="22;38;12;30;22" dur="1.2s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="46;30;56;38;46" dur="1.2s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="487" y="42" width="8" height="28" rx="4" fill="#9333EA" opacity="0.8">
+    <animate attributeName="height" values="28;12;36;20;28" dur="1.7s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="42;58;32;48;42" dur="1.7s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="502" y="50" width="8" height="18" rx="4" fill="#7C3AED" opacity="0.7">
+    <animate attributeName="height" values="18;34;8;24;18" dur="1.4s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="50;34;60;44;50" dur="1.4s" repeatCount="indefinite"/>
+  </rect>
+</svg>
+
+<!-- ─── Typewriter ─── -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&multiline=true&width=600&height=100&lines=%22Hey+Luthando%2C+remind+me+to+study%22;Your+assistant+understands+%E2%80%94+and+talks+back.;Built+with+%E2%9D%A4%EF%B8%8F+by+Luthando+Candlovu" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=650&height=50&lines=%F0%9F%8E%A4+%22Hey+Luthando%2C+remind+me+to+study%22;%F0%9F%A7%A0+Your+assistant+understands+%E2%80%94+and+talks+back;%F0%9F%94%94+It+learns+your+habits+and+checks+in+first;%E2%9C%A8+Built+with+passion+by+Luthando+Candlovu" alt="Typing SVG"/>
 </a>
 
-<br/>
-
-<!-- Animated Badges -->
-<p>
-  <img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-0.100+-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React%20Native-0.76-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/spaCy-NLP-09A3D5?style=for-the-badge&logo=spacy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Voice-Web%20Speech%20API-FF6B35?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</p>
-<p>
-  <img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=for-the-badge&logo=github"/>
-  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge&logo=statuspage"/>
-  <img src="https://img.shields.io/github/stars/LuthandoCandlovu/Smart_Assistance?style=for-the-badge&color=FFD700&logo=github"/>
-</p>
-
----
-
-<!-- Demo GIF -->
-<img src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" width="600" alt="Voice Assistant Demo" style="border-radius: 12px;"/>
-
 <br/><br/>
+
+<!-- ─── Badges ─── -->
+<p>
+  <a href="#"><img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=1a1a2e"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/FastAPI-0.100+-009688?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=1a1a2e"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/spaCy-NLP-09A3D5?style=for-the-badge&logoColor=white&labelColor=1a1a2e"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/React%20Native-0.76-61DAFB?style=for-the-badge&logo=react&logoColor=black&labelColor=1a1a2e"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/Web%20Speech%20API-Voice-FF6B35?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1a1a2e"/></a>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge&labelColor=1a1a2e"/>
+  <img src="https://img.shields.io/badge/PRs-Welcome%20%F0%9F%91%8B-10B981?style=for-the-badge&logo=github&labelColor=1a1a2e"/>
+  <img src="https://img.shields.io/badge/Status-Active%20%F0%9F%9F%A2-success?style=for-the-badge&labelColor=1a1a2e"/>
+  <img src="https://img.shields.io/github/stars/LuthandoCandlovu/Smart_Assistance?style=for-the-badge&color=FFD700&logo=github&labelColor=1a1a2e&label=Stars%20%E2%AD%90"/>
+</p>
 
 </div>
 
 ---
 
-## 🌟 What is Hey Luthando?
+<br/>
 
-> A **context-aware, voice-activated AI assistant** that doesn't just answer — it *anticipates*. Say **"Hey Luthando"** and watch it adapt to your time of day, your habits, and your life. It talks back, learns your routine, and proactively nudges you before you even ask.
-
----
-
-## ✨ Feature Showcase
+## 🖥️ App Preview
 
 <div align="center">
 
-| Feature | Description | Status |
-|:-------:|:-----------:|:------:|
-| 🎤 **Wake Word** | Hands-free activation via *"Hey Luthando"* | ✅ Live |
-| 🧠 **NLP Engine** | Intent recognition + entity extraction with spaCy | ✅ Live |
-| 🔔 **Proactive Mode** | *"You usually study now — want to start?"* | ✅ Live |
-| 💬 **Chat History** | Full conversational UI with voice output | ✅ Live |
-| 🌍 **Weather** | Real-time weather data via external API | ✅ Live |
-| 📱 **PWA Ready** | Works on mobile as a Progressive Web App | ✅ Live |
-| 🔐 **Voice Auth** | Speaker identification & authentication | 🔜 Soon |
-| 🏠 **Smart Home** | Mock smart home device integration | 🔜 Soon |
+<img src="https://github.com/user-attachments/assets/e6f41ef1-d479-4b54-a9d9-e65074142990" width="800" alt="Hey Luthando — Smart Assistant Interface"/>
+
+<br/>
+
+> *The Smart Assistant UI — clean, conversational, and voice-ready*
+
+</div>
+
+<br/>
+
+---
+
+## 🌟 What is Hey Luthando?
+
+<div align="center">
+
+```
+╔══════════════════════════════════════════════════════════════════════╗
+║                                                                      ║
+║   A context-aware, voice-activated AI assistant that doesn't         ║
+║   just answer — it  A N T I C I P A T E S.                          ║
+║                                                                      ║
+║   Say  "Hey Luthando"  and watch it adapt to your time of day,       ║
+║   your habits, and your life. It talks back, learns your routine,    ║
+║   and proactively nudges you — before you even ask.                  ║
+║                                                                      ║
+╚══════════════════════════════════════════════════════════════════════╝
+```
+
+</div>
+
+---
+
+##  Feature Showcase
+
+<div align="center">
+
+| &nbsp;Feature&nbsp; | Description | Status |
+|:---:|:---|:---:|
+| 🎤 **Wake Word** | Hands-free activation — just say *"Hey Luthando"* | ![](https://img.shields.io/badge/-LIVE-10B981?style=flat-square) |
+| 🧠 **NLP Engine** | Intent recognition + entity extraction powered by spaCy | ![](https://img.shields.io/badge/-LIVE-10B981?style=flat-square) |
+| 🔔 **Proactive Mode** | *"You usually study now — want to start?"* | ![](https://img.shields.io/badge/-LIVE-10B981?style=flat-square) |
+| 💬 **Conversational UI** | Full chat history with beautiful voice output | ![](https://img.shields.io/badge/-LIVE-10B981?style=flat-square) |
+| 🌍 **Real-time Weather** | Live weather via external API integration | ![](https://img.shields.io/badge/-LIVE-10B981?style=flat-square) |
+| 📱 **PWA / Mobile** | Works as a Progressive Web App on any device | ![](https://img.shields.io/badge/-LIVE-10B981?style=flat-square) |
+| 🔐 **Voice Auth** | Speaker identification & voice authentication | ![](https://img.shields.io/badge/-COMING%20SOON-F59E0B?style=flat-square) |
+| 🏠 **Smart Home** | Control mock smart home devices by voice | ![](https://img.shields.io/badge/-COMING%20SOON-F59E0B?style=flat-square) |
+| 🔇 **Offline Mode** | Full offline via Whisper.cpp / Vosk | ![](https://img.shields.io/badge/-PLANNED-6366F1?style=flat-square) |
+
+</div>
+
+---
+
+## 🎬 Live Demo
+
+<div align="center">
+
+<img src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" width="520" alt="Voice Demo GIF"/>
+
+<br/><br/>
+
+**💬 Try saying these after *"Hey Luthando"*:**
+
+```
+🗣️  "Remind me to study tonight"      →   📌 Sets a contextual reminder
+🗣️  "What's the weather like?"        →   🌦️  Fetches live weather data
+🗣️  "How are you?"                    →   😄 Casual, personality-driven reply
+🗣️  "What should I do right now?"     →   💡 Habit-based proactive suggestion
+🗣️  "Set a timer for 25 minutes"      →   ⏱️  Pomodoro-style focus timer
+```
 
 </div>
 
@@ -65,165 +183,176 @@
 
 ```mermaid
 flowchart TB
-    subgraph Client["🌐 Client Layer"]
+    User(["👤 User"])
+
+    subgraph CLIENT["  🌐  CLIENT LAYER  "]
         direction LR
-        User["👤 User"]
-        Browser["🖥️ Browser\nFrontend"]
-        TTS["🔊 Text-to-Speech\nWeb Speech API"]
-        STT["🎙️ Speech-to-Text\nWeb Speech API"]
         Wake["⚡ Wake Word\nannyang.js"]
+        STT["🎙️ Speech-to-Text\nWeb Speech API"]
+        UI["🖥️ Chat UI\nHTML / CSS / JS"]
+        TTS["🔊 Text-to-Speech\nWeb Speech API"]
     end
 
-    subgraph Backend["🐍 Backend Layer (FastAPI)"]
-        direction LR
-        API["🔌 REST API\n/api/chat"]
-        NLP["🧠 NLP Engine\nspaCy"]
-        Context["⚙️ Context Engine\nTime + Habits"]
-        Suggest["💡 Proactive\nSuggestion Service"]
+    subgraph BACKEND["  🐍  BACKEND LAYER — FastAPI  "]
+        direction TB
+        Router["🔌 API Router\nPOST /api/chat"]
+        NLP["🧠 NLP Engine\nspaCy · Intent + Entity"]
+        CTX["⚙️ Context Engine\nTime · Habits · Rules"]
+        PRO["💡 Proactive Service\nPolling every 30 s"]
     end
 
-    subgraph Storage["💾 Storage Layer"]
-        Habits["📁 habits.json"]
-        Timestamps["⏱️ timestamps.json"]
+    subgraph STORAGE["  💾  DATA LAYER  "]
+        H["📁 habits.json"]
+        T["⏱️ timestamps.json"]
     end
 
-    subgraph External["🌍 External Services"]
-        Weather["🌦️ Weather API"]
+    subgraph EXTERNAL["  🌍  EXTERNAL  "]
+        W["🌦️ Weather API"]
     end
 
-    User -->|"Hey Luthando..."| Wake
+    User -->|"Hey Luthando…"| Wake
     Wake --> STT
-    STT -->|"transcribed text"| Browser
-    Browser -->|"POST /api/chat"| API
-    API --> NLP
-    NLP --> Context
-    Context --> Habits
-    Context --> Suggest
-    Suggest --> Timestamps
-    API -->|"weather intent"| Weather
-    API -->|"JSON response"| Browser
-    Browser --> TTS
-    TTS -->|"voice output"| User
+    STT -->|transcribed text| UI
+    UI -->|POST request| Router
+    Router --> NLP
+    NLP --> CTX
+    CTX <--> H
+    CTX --> PRO
+    PRO <--> T
+    Router -->|weather intent| W
+    Router -->|JSON reply| UI
+    UI --> TTS
+    TTS -->|voice| User
 
-    style Client fill:#1a1a2e,stroke:#a78bfa,color:#fff
-    style Backend fill:#16213e,stroke:#06b6d4,color:#fff
-    style Storage fill:#0f3460,stroke:#f59e0b,color:#fff
-    style External fill:#1a1a2e,stroke:#10b981,color:#fff
+    style CLIENT   fill:#1a0533,stroke:#7C3AED,color:#E9D5FF
+    style BACKEND  fill:#0d1b4b,stroke:#3B82F6,color:#BFDBFE
+    style STORAGE  fill:#0f3460,stroke:#F59E0B,color:#FEF3C7
+    style EXTERNAL fill:#0a2e1a,stroke:#10B981,color:#D1FAE5
 ```
 
 ---
 
-## 🔄 Request Lifecycle
+## 🔄 Voice Request Lifecycle
 
 ```mermaid
 sequenceDiagram
-    actor 👤 User
-    participant 🎙️ STT as Speech-to-Text
-    participant ⚡ Wake as Wake Word Engine
-    participant 🐍 API as FastAPI Backend
-    participant 🧠 NLP as spaCy NLP
-    participant ⚙️ CTX as Context Engine
-    participant 🔊 TTS as Text-to-Speech
+    actor User as 👤 User
+    participant Wake as ⚡ Wake Word
+    participant STT  as 🎙️ Speech-to-Text
+    participant API  as 🐍 FastAPI
+    participant NLP  as 🧠 spaCy NLP
+    participant CTX  as ⚙️ Context Engine
+    participant TTS  as 🔊 Text-to-Speech
 
-    👤 User->>⚡ Wake: "Hey Luthando, remind me to study"
-    ⚡ Wake->>🎙️ STT: Activate listening
-    🎙️ STT->>🐍 API: POST { text: "remind me to study" }
-    🐍 API->>🧠 NLP: Parse intent & entities
-    🧠 NLP-->>🐍 API: { intent: "reminder", entity: "study" }
-    🐍 API->>⚙️ CTX: Check time + habits
-    ⚙️ CTX-->>🐍 API: Evening slot, habit match ✅
-    🐍 API-->>🎙️ STT: { response: "Reminder set! You usually study now 📚" }
-    🎙️ STT->>🔊 TTS: Speak response
-    🔊 TTS->>👤 User: 🔊 Voice reply
+    Note over User,TTS: Full round-trip  < 400 ms  on local network
+
+    User ->> Wake: "Hey Luthando, remind me to study"
+    Wake ->> STT: Activate listening
+    STT  ->> API: POST /api/chat { text }
+    API  ->> NLP: parse(text)
+    NLP -->> API: { intent: "reminder", entity: "study" }
+    API  ->> CTX: check_context(intent, entity)
+    CTX -->> API: { match: true, habit_score: 0.87 }
+    API -->> STT: { response: "Reminder set! You usually study now 📚" }
+    STT  ->> TTS: speak(response)
+    TTS  ->> User: 🔊 Voice reply
 ```
 
 ---
 
 ## 🚀 Getting Started
 
-### Prerequisites
+<details open>
+<summary><b>📋 Prerequisites</b></summary>
+<br/>
 
-```bash
-# Make sure you have these installed
-python >= 3.9
-node >= 18.0 (optional, for React Native)
-Chrome or Edge browser (for Web Speech API)
+```
+✅  Python 3.9+
+✅  Chrome or Edge  (Firefox has partial Web Speech API support)
+✅  Node 18+        (optional — only needed for React Native)
+✅  Microphone access granted in browser
 ```
 
-### 1️⃣ Clone the Repository
+</details>
+
+<br/>
+
+### `Step 1` &nbsp;—&nbsp; Clone
 
 ```bash
 git clone https://github.com/LuthandoCandlovu/Smart_Assistance.git
 cd Smart_Assistance
 ```
 
-### 2️⃣ Backend Setup (Python + FastAPI)
+### `Step 2` &nbsp;—&nbsp; Backend
 
 ```bash
 cd backend
 
-# Create & activate virtual environment
+# 🐍 Set up virtual environment
 python -m venv venv
-source venv/bin/activate          # 🐧 Linux / macOS
-# .\venv\Scripts\Activate.ps1    # 🪟 Windows PowerShell
+source venv/bin/activate          # Linux / macOS
+# .\venv\Scripts\Activate.ps1    # Windows PowerShell
 
-# Install dependencies
+# 📦 Install dependencies
 pip install -r requirements.txt
-
-# Download the spaCy English model
 python -m spacy download en_core_web_sm
 
-# 🚀 Launch the server
+# 🚀 Start the server
 uvicorn app:app --reload --host 0.0.0.0 --port 8000
 ```
 
-> ✅ Backend running at **http://localhost:8000**  
-> 📖 API docs available at **http://localhost:8000/docs**
+| Endpoint | Method | Description |
+|----------|--------|-------------|
+| `/` | `GET` | Health check |
+| `/api/chat` | `POST` | Main conversation endpoint |
+| `/api/suggest` | `GET` | Proactive suggestion poll |
+| `/docs` | `GET` | Auto-generated Swagger UI |
 
-### 3️⃣ Frontend Setup
+### `Step 3` &nbsp;—&nbsp; Frontend
 
 ```bash
-# No build step needed! Just open the file:
-open frontend.html          # macOS
-start frontend.html         # Windows
-xdg-open frontend.html      # Linux
+# Zero build step — just open:
+open frontend.html        # macOS
+start frontend.html       # Windows
+xdg-open frontend.html    # Linux
 ```
 
-> ⚠️ **Use Chrome or Edge** for full Web Speech API support. Firefox has limited support.  
-> 🎤 Grant microphone access when prompted.
+> 💡 **Tip:** Need HTTPS for microphone on stricter browsers?  
+> Run `python -m http.server 8080` and open `http://localhost:8080/frontend.html`
 
 ---
 
-## 🧠 Tech Stack Deep Dive
+## 🧠 Tech Stack
 
 <div align="center">
 
 ```
-┌─────────────────────────────────────────────────────────────────┐
-│                      🤖 Hey Luthando Stack                       │
-├────────────────────┬────────────────────┬───────────────────────┤
-│   🎤 VOICE LAYER   │   🐍 BACKEND        │   💾 DATA LAYER       │
-│                    │                    │                       │
-│  annyang.js        │  FastAPI (Python)  │  habits.json          │
-│  Web Speech API    │  spaCy NLP         │  timestamps.json      │
-│  TTS Synthesis     │  Context Engine    │  (JSON flat-file DB)  │
-│  Wake Word Detect  │  Proactive Poller  │                       │
-├────────────────────┴────────────────────┴───────────────────────┤
-│                     🌍 EXTERNAL SERVICES                         │
-│              Weather API  ·  (Smart Home API – soon)            │
-└─────────────────────────────────────────────────────────────────┘
+ ┌─────────────────────────────────────────────────────────────────────┐
+ │                🤖  H E Y   L U T H A N D O   S T A C K             │
+ ├──────────────────┬──────────────────────┬───────────────────────────┤
+ │  🎤 VOICE LAYER  │  🐍 BACKEND           │  💾 DATA / INFRA          │
+ │                  │                      │                           │
+ │  annyang.js      │  FastAPI (Python)    │  habits.json              │
+ │  Web Speech API  │  spaCy (NLP)         │  timestamps.json          │
+ │  TTS Synthesis   │  Context Engine      │  JSON flat-file store     │
+ │  Wake Word Rec.  │  Proactive Poller    │                           │
+ ├──────────────────┴──────────────────────┴───────────────────────────┤
+ │                      🌍 EXTERNAL SERVICES                            │
+ │           OpenWeather API  ·  Smart Home Mock API (coming soon)     │
+ └─────────────────────────────────────────────────────────────────────┘
 ```
 
 </div>
 
-| Component | Technology | Why? |
-|-----------|------------|------|
-| 🎤 Wake Word | `annyang.js` | Lightweight, browser-native, no server round-trip |
-| 🗣️ Speech-to-Text | Web Speech API | Zero latency, no API cost, runs on-device |
-| 🧠 NLP | `spaCy` (Python) | Fast, accurate, great entity recognition |
-| ⚡ Backend | `FastAPI` | Async Python, auto-generated API docs, blazing fast |
-| 🔊 Text-to-Speech | Web Speech API | Native browser TTS, multi-voice support |
-| 💾 Storage | JSON files | Simple, portable, zero-dependency persistence |
+| Layer | Technology | Why chosen |
+|:---:|:---|:---|
+| 🎤 Wake Word | `annyang.js` | Browser-native, zero latency, no server round-trip |
+| 🗣️ Speech-to-Text | Web Speech API | On-device, free, Chrome/Edge optimised |
+| 🧠 NLP | `spaCy` | Fast, accurate, excellent entity recognition |
+| ⚡ API | `FastAPI` | Async Python, blazing fast, auto Swagger docs |
+| 🔊 TTS | Web Speech API | Multi-voice, no API key, works offline |
+| 💾 Storage | JSON files | Zero-dependency, portable, human-readable |
 
 ---
 
@@ -233,39 +362,21 @@ xdg-open frontend.html      # Linux
 Smart_Assistance/
 │
 ├── 📂 backend/
-│   ├── 🐍 app.py                 # FastAPI application entry point
-│   ├── 🧠 nlp_engine.py          # spaCy NLP processing
-│   ├── ⚙️  context_engine.py      # Time + habit context logic
-│   ├── 💡 proactive.py           # Proactive suggestion service
-│   ├── 📁 data/
-│   │   ├── 📄 habits.json        # Learnt user habits
-│   │   └── ⏱️  timestamps.json    # Last suggestion times
+│   ├── 🐍 app.py                  ← FastAPI application entry point
+│   ├── 🧠 nlp_engine.py           ← spaCy intent + entity parser
+│   ├── ⚙️  context_engine.py       ← Time, habit & contextual rules
+│   ├── 💡 proactive.py            ← Proactive suggestion polling service
+│   ├── 📂 data/
+│   │   ├── 📄 habits.json         ← Learnt user habits store
+│   │   └── ⏱️  timestamps.json     ← Last suggestion timestamps
 │   └── 📋 requirements.txt
 │
-├── 🌐 frontend.html              # Single-file frontend (HTML + JS + CSS)
+├── 🌐 frontend.html               ← Single-file UI  (HTML + CSS + JS)
 ├── 📸 screenshots/
+│   └── 🖼️  app-preview.png
 ├── 🎬 demo.gif
 └── 📖 README.md
 ```
-
----
-
-## 🎬 Demo
-
-<div align="center">
-
-<img src="https://media.giphy.com/media/26AHONQ79FdWZhcy0/giphy.gif" width="500" alt="Smart Assistant Demo"/>
-
-**Try these commands after saying "Hey Luthando":**
-
-| 🗣️ Say this... | 🤖 It does this... |
-|:---:|:---:|
-| *"Remind me to study tonight"* | Sets a contextual reminder |
-| *"What's the weather?"* | Fetches real-time weather |
-| *"How are you?"* | Casual, personality-driven chat |
-| *"What should I do now?"* | Proactive habit-based suggestion |
-
-</div>
 
 ---
 
@@ -273,21 +384,22 @@ Smart_Assistance/
 
 ```mermaid
 gantt
-    title Hey Luthando — Development Roadmap
+    title  Hey Luthando — Development Roadmap
     dateFormat  YYYY-MM
-    section ✅ Done
-    Wake word detection        :done, 2024-01, 2024-02
-    NLP intent recognition     :done, 2024-02, 2024-03
-    Proactive suggestions      :done, 2024-03, 2024-04
-    PWA support                :done, 2024-04, 2024-05
-    section 🔜 In Progress
-    Voice authentication       :active, 2024-06, 2024-08
-    Push notifications         :active, 2024-07, 2024-09
+    section Shipped
+    Wake word and STT            :done,   2024-01, 2024-02
+    NLP intent recognition       :done,   2024-02, 2024-03
+    Context-aware suggestions    :done,   2024-03, 2024-04
+    Proactive habit polling      :done,   2024-04, 2024-05
+    PWA mobile support           :done,   2024-05, 2024-06
+    section 🔧 In Progress
+    Voice authentication         :active, 2024-06, 2024-08
+    Push notifications           :active, 2024-07, 2024-09
     section 🌟 Planned
-    Full offline mode (Whisper):  2024-09, 2024-11
-    Smart home integration     :  2024-10, 2025-01
-    React Native mobile app    :  2024-11, 2025-02
-    Multi-language support     :  2025-01, 2025-04
+    Full offline mode (Whisper)  :        2024-09, 2024-11
+    Smart home integration       :        2024-10, 2025-01
+    React Native mobile app      :        2024-11, 2025-02
+    Multi-language support       :        2025-01, 2025-04
 ```
 
 ---
@@ -296,36 +408,49 @@ gantt
 
 <div align="center">
 
-**Contributions are what make the open-source community amazing! 🚀**
+**Every PR, issue, and idea makes this better. Jump in! 🚀**
 
 </div>
 
-1. **Fork** the repo
-2. **Create** your feature branch: `git checkout -b feature/AmazingFeature`
-3. **Commit** your changes: `git commit -m 'Add some AmazingFeature'`
-4. **Push** to the branch: `git push origin feature/AmazingFeature`
-5. **Open** a Pull Request 🎉
+```bash
+# 1️⃣  Fork on GitHub, then clone your fork
+git clone https://github.com/<your-username>/Smart_Assistance.git
+
+# 2️⃣  Create your feature branch
+git checkout -b feature/my-cool-feature
+
+# 3️⃣  Commit with a clear message
+git commit -m "✨ Add my cool feature"
+
+# 4️⃣  Push and open a Pull Request
+git push origin feature/my-cool-feature
+```
 
 <details>
-<summary>📋 Contribution Guidelines</summary>
+<summary>📋Contribution Guidelines</summary>
+<br/>
 
-- Follow PEP 8 for Python code
-- Keep components small and focused
-- Write clear commit messages
-- Test your changes in Chrome and Edge
-- Update the README if you add new features
+- Follow **PEP 8** for all Python code
+- Keep components small and single-purpose
+- Write clear, descriptive commit messages
+- Test in **Chrome** and **Edge** before submitting
+- Update the README if you add a new feature or endpoint
 
 </details>
 
 ---
 
-## 📊 Stats
+## 📊 GitHub Stats
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=LuthandoCandlovu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=06b6d4)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=LuthandoCandlovu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d0221&title_color=A78BFA&icon_color=7C3AED&text_color=C4B5FD&border_radius=12"/>
+&nbsp;
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuthandoCandlovu&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d0221&title_color=A78BFA&text_color=C4B5FD&border_radius=12"/>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=LuthandoCandlovu&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa)
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=LuthandoCandlovu&bg_color=0d0221&color=A78BFA&line=7C3AED&point=C4B5FD&area=true&hide_border=true" width="95%" alt="Contribution Graph"/>
 
 </div>
 
@@ -337,19 +462,35 @@ gantt
 MIT License — © 2024 Luthando Candlovu
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software... (you know the rest 😄)
+of this software... you know the rest   Go build something amazing!
 ```
 
 ---
 
+<!-- ═══════════════════════  FOOTER  ═══════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=shark&color=0:000d1f,50:0d1b4b,100:1a0533&height=100&section=footer&reversal=true&animation=twinkling" width="100%"/>
 
-**Made with 🎤 voice, 🧠 intelligence, and ❤️ by Luthando Candlovu**
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-LuthandoCandlovu-181717?style=for-the-badge&logo=github)](https://github.com/LuthandoCandlovu)
+<!-- Animated snake contribution grid -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"/>
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="88%"/>
+</picture>
 
-*⭐ Star this repo if Hey Luthando impressed you!*
+<br/><br/>
+
+**Made with** &nbsp;🎤&nbsp; **voice,** &nbsp;🧠&nbsp; **intelligence, and** &nbsp;❤️&nbsp; **by**
+
+[![GitHub](https://img.shields.io/badge/Luthando%20Candlovu-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LuthandoCandlovu)
+
+<br/>
+
+*If Hey Luthando impressed you, drop a ⭐ — it means the world!*
+
+<img src="https://komarev.com/ghpvc/?username=LuthandoCandlovu&label=Profile+Views&color=7C3AED&style=flat-square" alt="Profile Views"/>
 
 </div>
